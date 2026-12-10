@@ -3,7 +3,8 @@
 Runtime payload for the `app.pbmobile.nativo` launcher (signed with
 `pbm-native.jks`, cert SHA-1 `9654e78fbeb8d5cbb2c351094ec4bfee23d87b1b`).
 
-- `menu.bin` — menu + bypass preboot + wallhack/no-recoil
+- `menu.bin` — preboot (HD kentang, 244 fps, stable ping) + wallhack/no-recoil
+  + bypass; silent aim (body lock) is applied by the bundle patch, not here
 - `esp.bin` — ESP module
 - `login_guard.bin` — lobby guard
 - `ver.txt` — payload stamp; the app only re-downloads when this changes
@@ -20,3 +21,5 @@ APK (and a rebuilt APK keeps its cache).
 
 Update flow: `sh build.sh` → upload `build/payload/*.bin` and bump `ver.txt`
 with `sha256sum build/payload/menu.bin | cut -c1-16`.
+
+Current stamp: `b0824def7167f65c` (bundle `v=202612092100`).
