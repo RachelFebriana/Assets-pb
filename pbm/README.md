@@ -22,4 +22,4 @@ APK (and a rebuilt APK keeps its cache).
 Update flow: `sh build.sh` → upload `build/payload/*.bin` and bump `ver.txt`
 with `sha256sum build/payload/menu.bin | cut -c1-16`.
 
-Current stamp: `ca3f4fd37e67f452` (bundle `v=202612092100`).
+Current stamp: `ca3f4fd37e67f452r2` (bundle `v=202612092100`).
